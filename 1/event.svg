@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#1f4d3a"/>
+  <g stroke="#ffffff" stroke-opacity=".12" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800"/>
+    <path d="M100 0V450M200 0V450M300 0V450M400 0V450M500 0V450M600 0V450M700 0V450"/>
+  </g>
+  <text x="60" y="230" fill="#faf8f4" font-family="Georgia,serif" font-size="76">CodeSprint</text>
+  <text x="62" y="290" fill="#faf8f4" fill-opacity=".8" font-family="Georgia,serif" font-size="30">24 hours  ·  24 January 2027</text>
+</svg>

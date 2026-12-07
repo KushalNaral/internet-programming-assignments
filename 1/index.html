@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CodeSprint 2026: 24-Hour College Hackathon in Kathmandu</title>
+    <meta
+      name="description"
+      content="Join CodeSprint 2026, a 24-hour student hackathon in Kathmandu on 24 January 2027. Build a project with your team, meet mentors and win prizes. Register now."
+    />
+    <meta
+      property="og:title"
+      content="CodeSprint 2026: 24-Hour College Hackathon"
+    />
+    <meta
+      property="og:description"
+      content="A 24-hour student hackathon in Kathmandu. Form a team, build something useful and present it to mentors."
+    />
+    <meta property="og:image" content="event.svg" />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="badge.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <p class="site-header__eyebrow">Student Hackathon</p>
+      <h1 class="site-header__title">CodeSprint 2026</h1>
+      <p class="site-header__tagline">
+        Twenty-four hours. One idea. Build it together.
+      </p>
+      <event-badge label="Registration open"></event-badge>
+    </header>
+
+    <nav class="site-nav" aria-label="Page sections">
+      <ul>
+        <li><a href="#details">Details</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#register">Register</a></li>
+      </ul>
+    </nav>
+
+    <main id="main" class="page">
+      <section id="details" class="block" aria-labelledby="details-title">
+        <h2 id="details-title">About the event</h2>
+        <p>
+          CodeSprint is a one-day hackathon for college students. Teams of up to
+          four people choose a problem from their own community, design a
+          solution and build a working prototype before the clock runs out.
+          Mentors from local software companies will be around all day to give
+          feedback.
+        </p>
+
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd><time datetime="2027-01-24">Sunday, 24 January 2027</time></dd>
+          <dt>Time</dt>
+          <dd>
+            <time datetime="2027-01-24T09:00">9:00 AM</time> to
+            <time datetime="2027-01-25T09:00">9:00 AM next day</time>
+          </dd>
+          <dt>Venue</dt>
+          <dd>Main Seminar Hall, Kathmandu</dd>
+          <dt>Fee</dt>
+          <dd>Free, food included</dd>
+        </dl>
+
+        <figure class="figure">
+          <img
+            src="event.svg"
+            alt="CodeSprint 2026 poster: the event name over a pattern of thin green lines"
+            width="800"
+            height="450"
+          />
+          <figcaption>The CodeSprint 2026 poster.</figcaption>
+        </figure>
+      </section>
+
+      <section id="schedule" class="block" aria-labelledby="schedule-title">
+        <h2 id="schedule-title">Schedule</h2>
+        <article class="slot">
+          <h3><time datetime="09:00">9:00 AM</time> Opening</h3>
+          <p>Welcome, rules, and the problem themes are announced.</p>
+        </article>
+        <article class="slot">
+          <h3><time datetime="10:00">10:00 AM</time> Hacking begins</h3>
+          <p>Teams start building. Mentors check in every two hours.</p>
+        </article>
+        <article class="slot">
+          <h3><time datetime="08:00">8:00 AM</time> Final presentations</h3>
+          <p>
+            Each team gets five minutes to demo, followed by judging and prizes.
+          </p>
+        </article>
+      </section>
+
+      <section id="faq" class="block" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details>
+          <summary>Do I need a team to register?</summary>
+          <p>
+            No. Register on your own and we will help you find a team at the
+            opening session.
+          </p>
+        </details>
+        <details>
+          <summary>What should I bring?</summary>
+          <p>
+            Your laptop, charger, a college ID card and a water bottle. We
+            provide Wi-Fi, snacks and meals.
+          </p>
+        </details>
+        <details>
+          <summary>Can beginners take part?</summary>
+          <p>
+            Yes. Every team gets a mentor, and you can contribute through
+            design, research or presentation as well as code.
+          </p>
+        </details>
+        <details>
+          <summary>Will I get a certificate?</summary>
+          <p>
+            Every participant who stays for the final presentations receives a
+            certificate.
+          </p>
+        </details>
+      </section>
+
+      <section id="register" class="block" aria-labelledby="register-title">
+        <h2 id="register-title">Register</h2>
+        <form class="form" action="#" method="post">
+          <p class="form__field">
+            <label for="fullname">Full name</label>
+            <input
+              type="text"
+              id="fullname"
+              name="fullname"
+              required
+              minlength="3"
+              autocomplete="name"
+            />
+          </p>
+
+          <p class="form__field">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              autocomplete="email"
+            />
+          </p>
+
+          <p class="form__field">
+            <label for="mobile">Mobile number</label>
+            <input
+              type="tel"
+              id="mobile"
+              name="mobile"
+              required
+              pattern="9[78][0-9]{8}"
+              inputmode="numeric"
+              maxlength="10"
+              title="Ten digits starting with 97 or 98"
+              autocomplete="tel"
+            />
+            <small>Ten digits, starting with 97 or 98.</small>
+          </p>
+
+          <p class="form__field">
+            <label for="dob">Date of birth</label>
+            <input type="date" id="dob" name="dob" required max="2010-12-07" />
+            <small>You must be 16 or older.</small>
+          </p>
+
+          <p class="form__field">
+            <label for="college">College</label>
+            <input
+              type="text"
+              id="college"
+              name="college"
+              list="colleges"
+              required
+            />
+            <datalist id="colleges">
+              <option value="Tribhuvan University"></option>
+              <option value="Kathmandu University"></option>
+              <option value="Pokhara University"></option>
+              <option value="Purbanchal University"></option>
+              <option value="Patan Academy of Health Sciences"></option>
+            </datalist>
+          </p>
+
+          <fieldset class="form__fieldset">
+            <legend>T-shirt size</legend>
+            <label class="form__choice"
+              ><input type="radio" name="size" value="S" required /> S</label
+            >
+            <label class="form__choice"
+              ><input type="radio" name="size" value="M" /> M</label
+            >
+            <label class="form__choice"
+              ><input type="radio" name="size" value="L" /> L</label
+            >
+            <label class="form__choice"
+              ><input type="radio" name="size" value="XL" /> XL</label
+            >
+          </fieldset>
+
+          <p class="form__field form__field--check">
+            <input type="checkbox" id="terms" name="terms" required />
+            <label for="terms"
+              >I agree to follow the event code of conduct.</label
+            >
+          </p>
+
+          <p class="form__actions">
+            <button type="submit" class="button">Submit</button>
+            <button type="reset" class="button button--quiet">Reset</button>
+          </p>
+        </form>
+      </section>
+
+      <aside class="aside" aria-labelledby="aside-title">
+        <h2 id="aside-title">Good to know</h2>
+        <ul>
+          <li>Registration closes on 17 January 2027.</li>
+          <li>Seats are limited to 120 participants.</li>
+          <li>Prizes for the top three teams.</li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <p>CodeSprint 2026. Organised by the college IT club.</p>
+      <p><a href="mailto:codesprint@example.com">codesprint@example.com</a></p>
+    </footer>
+  </body>
+</html>
