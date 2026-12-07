@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Course Cards</title>
+
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="page__header">
+        <h1 class="page__title">Our Courses</h1>
+
+        <button class="theme-toggle" id="themeToggle">Toggle Theme</button>
+      </header>
+
+      <section class="filter-bar">
+        <button
+          class="filter-bar__button filter-bar__button--active"
+          data-filter="all"
+        >
+          All
+        </button>
+
+        <button class="filter-bar__button" data-filter="Bachelor">
+          Bachelor
+        </button>
+
+        <button class="filter-bar__button" data-filter="Master">Master</button>
+      </section>
+
+      <section class="course-grid">
+        <course-card title="BCA" duration="4 years" level="Bachelor">
+          Computer Applications course.
+        </course-card>
+
+        <course-card title="MCA" duration="2 years" level="Master">
+          Advanced Computer Applications course.
+        </course-card>
+
+        <course-card title="BIM" duration="4 years" level="Bachelor">
+          Bachelor of Information Management.
+        </course-card>
+      </section>
+    </main>
+
+    <script src="course-card.js" defer></script>
+
+    <script>
+      // Theme toggle
+      const themeButton = document.getElementById("themeToggle");
+
+      themeButton.addEventListener("click", () => {
+        document.querySelectorAll("course-card").forEach((card) => {
+          const dark = card.getAttribute("theme") === "dark";
+
+          card.setAttribute("theme", dark ? "light" : "dark");
+        });
+      });
+
+      // Course filter
+      const filterButtons = document.querySelectorAll(".filter-bar__button");
+      const cards = document.querySelectorAll("course-card");
+
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const filter = button.dataset.filter;
+
+          filterButtons.forEach((btn) => {
+            btn.classList.remove("filter-bar__button--active");
+          });
+
+          button.classList.add("filter-bar__button--active");
+
+          cards.forEach((card) => {
+            const level = card.getAttribute("level");
+
+            card.classList.toggle(
+              "is-hidden",
+              filter !== "all" && level !== filter,
+            );
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
